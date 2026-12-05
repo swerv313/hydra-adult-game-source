@@ -1,0 +1,17 @@
+{
+  "name": "General Games Catalogue",
+  "sources": [
+    {
+      "id": "local-csv",
+      "type": "csv",
+      "enabled": true,
+      "path": "data/games.csv"
+    },
+    {
+      "id": "local-json",
+      "type": "json",
+      "enabled": true,
+      "path": "data/games.json"
+    }
+  ]
+}
