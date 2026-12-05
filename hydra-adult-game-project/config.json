@@ -1,0 +1,8 @@
+{
+  "source_name": "Adult Games - curated downloads",
+  "itch_rss_feeds": [
+    "https://itch.io/feed/new.xml"
+  ],
+  "max_items_per_feed": 250,
+  "catalogue_title": "Adult Games Companion Catalogue"
+}

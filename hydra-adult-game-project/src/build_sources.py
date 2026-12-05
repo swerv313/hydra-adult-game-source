@@ -1,0 +1,158 @@
+#!/usr/bin/env python3
+"""Build a discovery catalogue and a Hydra-compatible download source.
+
+itch.io is ingested through public RSS feeds. F95zone and Nutaku entries are
+added through the auditable CSV import. Hydra downloads are an explicit
+allow-list in data/approved-downloads.csv.
+"""
+from __future__ import annotations
+
+import csv
+import json
+import re
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib.parse import urlparse
+
+import feedparser
+
+ROOT = Path(__file__).resolve().parents[1]
+CONFIG = ROOT / "config.json"
+COMMUNITY_CSV = ROOT / "data" / "community-listings.csv"
+DOWNLOADS_CSV = ROOT / "data" / "approved-downloads.csv"
+CATALOGUE_OUT = ROOT / "catalogue.json"
+HYDRA_OUT = ROOT / "hydra-source.json"
+
+ALLOWED_PLATFORMS = {"itch.io", "F95zone", "Nutaku"}
+# Mirrors the host patterns currently documented by Hydra. Keep this list
+# conservative; check the official docs before adding a new host.
+SUPPORTED_PREFIXES = (
+    "magnet:",
+    "https://gofile.io/",
+    "https://pixeldrain.com/",
+    "https://www.mediafire.com/",
+    "https://fuckingfast.co/",
+    "https://www.rootz.so/",
+    "https://archive.org/download/",
+    "https://datanodes.to/",
+    "https://vikingfile.com/",
+    "https://1fichier.com/",
+)
+
+def read_csv(path: Path) -> list[dict[str, str]]:
+    if not path.exists():
+        return []
+    with path.open("r", encoding="utf-8-sig", newline="") as f:
+        return [{k: (v or "").strip() for k, v in row.items()} for row in csv.DictReader(f)]
+
+def parse_date(value: str) -> str:
+    if not value:
+        return ""
+    # Keep ISO dates; tolerate common RSS date strings via feedparser.
+    try:
+        return datetime.fromisoformat(value.replace("Z", "+00:00")).date().isoformat()
+    except ValueError:
+        return value[:10]
+
+def load_itch(config: dict) -> list[dict]:
+    items: list[dict] = []
+    for feed_url in config.get("itch_rss_feeds", []):
+        parsed = feedparser.parse(feed_url)
+        if parsed.bozo and not parsed.entries:
+            print(f"WARNING: could not read RSS feed: {feed_url}", file=sys.stderr)
+            continue
+        for entry in parsed.entries[: int(config.get("max_items_per_feed", 250))]:
+            link = (entry.get("link") or "").strip()
+            title = re.sub(r"\s+", " ", (entry.get("title") or "").strip())
+            if not title or not link.startswith("https://"):
+                continue
+            published = entry.get("published_parsed") or entry.get("updated_parsed")
+            date = ""
+            if published:
+                date = datetime(*published[:6], tzinfo=timezone.utc).date().isoformat()
+            summary = re.sub(r"<[^>]+>", " ", entry.get("summary", ""))
+            summary = re.sub(r"\s+", " ", summary).strip()[:500]
+            items.append({
+                "platform": "itch.io",
+                "title": title,
+                "url": link,
+                "release_date": date,
+                "description": summary,
+                "adult": None,  # RSS alone is not reliable age verification.
+                "game_type": "Unknown",
+            })
+    return items
+
+def load_community() -> list[dict]:
+    result = []
+    for row in read_csv(COMMUNITY_CSV):
+        platform = row.get("platform", "")
+        title = row.get("title", "")
+        url = row.get("url", "")
+        if platform not in ALLOWED_PLATFORMS or not title or not url.startswith("https://"):
+            continue
+        adult_value = row.get("adult", "").lower()
+        adult = True if adult_value == "true" else False if adult_value == "false" else None
+        result.append({
+            "platform": platform,
+            "title": title,
+            "url": url,
+            "release_date": parse_date(row.get("release_date", "")),
+            "description": row.get("description", "")[:500],
+            "adult": adult,
+            "game_type": row.get("game_type", "Unknown") or "Unknown",
+        })
+    return result
+
+def valid_hydra_uri(uri: str) -> bool:
+    uri = uri.strip()
+    return any(uri.startswith(prefix) for prefix in SUPPORTED_PREFIXES)
+
+def load_approved_downloads() -> list[dict]:
+    grouped: dict[tuple[str, str, str], dict] = {}
+    for row in read_csv(DOWNLOADS_CSV):
+        title = row.get("title", "")
+        size = row.get("file_size", "")
+        uri = row.get("uri", "")
+        date = parse_date(row.get("upload_date", "")) or datetime.now(timezone.utc).date().isoformat()
+        if not title or not valid_hydra_uri(uri):
+            if uri:
+                print(f"Skipping unsupported Hydra URI for: {title}", file=sys.stderr)
+            continue
+        key = (title, size, date)
+        grouped.setdefault(key, {"title": title, "fileSize": size or "Unknown", "uris": [], "uploadDate": date})
+        if uri not in grouped[key]["uris"]:
+            grouped[key]["uris"].append(uri)
+    return list(grouped.values())
+
+def main() -> None:
+    config = json.loads(CONFIG.read_text(encoding="utf-8"))
+    catalogue = load_itch(config) + load_community()
+
+    # De-duplicate catalogue entries by platform + canonical URL.
+    unique = {}
+    for item in catalogue:
+        unique[(item["platform"], item["url"].rstrip("/"))] = item
+    catalogue = sorted(unique.values(), key=lambda x: (x["platform"].lower(), x["title"].lower()))
+
+    payload = {
+        "name": config.get("catalogue_title", "Game Catalogue"),
+        "generatedAt": datetime.now(timezone.utc).isoformat(),
+        "count": len(catalogue),
+        "items": catalogue,
+    }
+    CATALOGUE_OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    hydra_payload = {
+        "name": config.get("source_name", "Curated downloads"),
+        "downloads": load_approved_downloads(),
+    }
+    HYDRA_OUT.write_text(json.dumps(hydra_payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    print(f"Catalogue: {len(catalogue)} listings")
+    print(f"Hydra source: {len(hydra_payload['downloads'])} approved downloads")
+    print(f"Wrote {CATALOGUE_OUT.name} and {HYDRA_OUT.name}")
+
+if __name__ == "__main__":
+    main()
