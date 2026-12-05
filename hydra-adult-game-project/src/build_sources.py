@@ -157,7 +157,7 @@ def main() -> None:
         "items": catalogue,
     }
     CATALOGUE_OUT.write_text(
-        json.dumps(catalogue_payload, ensure_ascii=False, indent=2) + "\\n",
+        json.dumps(catalogue_payload, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
 
@@ -166,7 +166,7 @@ def main() -> None:
         "downloads": load_approved_downloads(),
     }
     HYDRA_OUT.write_text(
-        json.dumps(hydra_payload, ensure_ascii=False, indent=2) + "\\n",
+        json.dumps(hydra_payload, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
 
