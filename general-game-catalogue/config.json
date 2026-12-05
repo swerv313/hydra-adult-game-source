@@ -12,6 +12,24 @@
       "type": "json",
       "enabled": true,
       "path": "data/games.json"
+    },
+    {
+      "id": "wikidata-e-pegi3",
+      "type": "api",
+      "enabled": true,
+      "authorized": true,
+      "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fgame%20(SAMPLE(%3Flabel)%20AS%20%3Ftitle)%20(MIN(STR(%3Fwebsite))%20AS%20%3Furl)%20(MIN(%3Fdate)%20AS%20%3Frelease)%20WHERE%20%7B%0A%20%20%3Fgame%20wdt%3AP31%20wd%3AQ7889%3B%20wdt%3AP852%20wd%3AQ14864328%3B%20wdt%3AP908%20wd%3AQ14915512%3B%20wdt%3AP856%20%3Fwebsite%3B%20rdfs%3Alabel%20%3Flabel%20.%0A%20%20FILTER(LANG(%3Flabel)%20%3D%20%22en%22%20%26%26%20STRSTARTS(STR(%3Fwebsite)%2C%20%22https%3A%2F%2F%22))%0A%20%20FILTER%20NOT%20EXISTS%20%7B%20%3Fgame%20wdt%3AP852%20%3FotherESRB%20.%20FILTER(%3FotherESRB%20!%3D%20wd%3AQ14864328)%20%7D%0A%20%20FILTER%20NOT%20EXISTS%20%7B%20%3Fgame%20wdt%3AP908%20%3FotherPEGI%20.%20FILTER(%3FotherPEGI%20!%3D%20wd%3AQ14915512)%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fgame%20wdt%3AP577%20%3Fdate%20%7D%0A%7D%20GROUP%20BY%20%3Fgame%20ORDER%20BY%20%3Fgame%20LIMIT%20250",
+      "platform": "Wikidata",
+      "audience": "everyone",
+      "items_path": "results.bindings",
+      "fields": {
+        "title": "title.value",
+        "url": "url.value",
+        "release_date": "release.value"
+      },
+      "license": "CC0-1.0",
+      "license_url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "notes": "Explicit ESRB Everyone and PEGI 3; excludes conflicting ratings; official HTTPS website required. Max 250 distinct items."
     }
   ]
 }
