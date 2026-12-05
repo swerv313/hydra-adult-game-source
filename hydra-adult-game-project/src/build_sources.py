@@ -69,7 +69,7 @@ def load_itch(config: dict) -> list[dict]:
             continue
         for entry in parsed.entries[: int(config.get("max_items_per_feed", 250))]:
             link = (entry.get("link") or "").strip()
-            title = re.sub(r"\\s+", " ", (entry.get("title") or "").strip())
+            title = re.sub(r"\s+", " ", (entry.get("title") or "").strip())
             if not title or not link.startswith("https://"):
                 continue
             published = entry.get("published_parsed") or entry.get("updated_parsed")
@@ -77,7 +77,7 @@ def load_itch(config: dict) -> list[dict]:
             if published:
                 date = datetime(*published[:6], tzinfo=timezone.utc).date().isoformat()
             summary = re.sub(r"<[^>]+>", " ", entry.get("summary", ""))
-            summary = re.sub(r"\\s+", " ", summary).strip()[:500]
+            summary = re.sub(r"\s+", " ", summary).strip()[:500]
             items.append({
                 "platform": "itch.io",
                 "title": title,
