@@ -159,8 +159,17 @@ def main() -> None:
     catalogue = fresh + load_community()
 
     unique = {}
+    previous = json.loads(CATALOGUE_OUT.read_text(encoding="utf-8")) if CATALOGUE_OUT.exists() else {"items": []}
+    today = datetime.now(timezone.utc).date().isoformat()
+    for item in previous.get("items", []):
+        if item.get("platform") == "itch.io" and item.get("adult") is True:
+            item.setdefault("first_seen", today)
+            unique[(item["platform"], item["url"].rstrip("/"))] = item
     for item in catalogue:
-        unique[(item["platform"], item["url"].rstrip("/"))] = item
+        key = (item["platform"], item["url"].rstrip("/"))
+        item["first_seen"] = unique.get(key, {}).get("first_seen", today)
+        item["last_seen"] = today
+        unique[key] = item
     catalogue = sorted(unique.values(), key=lambda x: (x["platform"].lower(), x["title"].lower()))
 
     catalogue_payload = {
