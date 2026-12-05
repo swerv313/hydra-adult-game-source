@@ -151,6 +151,30 @@ def load_approved_downloads() -> list[dict]:
     return list(grouped.values())
 
 
+def apply_approved_artwork(items: list[dict]) -> None:
+    """Import manually reviewed, authorised, non-explicit artwork metadata."""
+    approved = {}
+    for row in read_csv(ROOT / "data" / "approved-artwork.csv"):
+        if row.get("approved", "").lower() != "true":
+            continue
+        def valid_image(value: str) -> bool:
+            try:
+                url = urlsplit(value)
+                return url.scheme == "https" and url.hostname == "img.itch.zone" and not url.username and not url.password
+            except ValueError:
+                return False
+        cover = row.get("cover_url", "")
+        screenshots = list(dict.fromkeys(u.strip() for u in row.get("screenshot_urls", "").split("|") if valid_image(u.strip())))[:12]
+        approved[row.get("game_url", "").rstrip("/")] = {
+            **({"cover_url": cover} if valid_image(cover) else {}),
+            **({"screenshot_urls": screenshots} if screenshots else {}),
+        }
+    for item in items:
+        item.pop("cover_url", None)
+        item.pop("screenshot_urls", None)
+        item.update(approved.get(item["url"].rstrip("/"), {}))
+
+
 def main() -> None:
     config = json.loads(CONFIG.read_text(encoding="utf-8"))
     fresh = load_itch(config)
@@ -171,6 +195,8 @@ def main() -> None:
         item["last_seen"] = today
         unique[key] = item
     catalogue = sorted(unique.values(), key=lambda x: (x["platform"].lower(), x["title"].lower()))
+
+    apply_approved_artwork(catalogue)
 
     catalogue_payload = {
         "name": config.get("catalogue_title", "Adult Games Catalogue"),
