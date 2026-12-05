@@ -1,7 +1,7 @@
 {
   "name": "Adult Games Companion Catalogue",
-  "generatedAt": "2026-12-05T13:28:24.599818+00:00",
-  "count": 43,
+  "generatedAt": "2026-12-05T14:31:15.918184+00:00",
+  "count": 44,
   "items": [
     {
       "platform": "itch.io",
@@ -273,6 +273,17 @@
       "url": "https://dinaki.itch.io/naruto-kunoichi-trainer-free-version",
       "release_date": "2023-12-10",
       "description": "NSFW parody game in Naruto's universe",
+      "adult": true,
+      "game_type": "Unknown",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05"
+    },
+    {
+      "platform": "itch.io",
+      "title": "NSFW Murim ⚔️🥰 [Free] [Strategy] [Windows] [Android]",
+      "url": "https://bosomstudio.itch.io/nsfw-murim",
+      "release_date": "2026-12-03",
+      "description": "From a weak unknown peasant to a legendary martial artist!",
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
