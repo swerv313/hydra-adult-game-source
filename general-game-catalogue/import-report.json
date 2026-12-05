@@ -1,0 +1,23 @@
+{
+  "generatedAt": "2026-12-05T16:06:40.066646+00:00",
+  "status": "ok",
+  "count": 0,
+  "sources": [
+    {
+      "id": "local-csv",
+      "read": 0,
+      "accepted": 0,
+      "rejected": 0,
+      "duplicates": 0,
+      "status": "ok"
+    },
+    {
+      "id": "local-json",
+      "read": 0,
+      "accepted": 0,
+      "rejected": 0,
+      "duplicates": 0,
+      "status": "ok"
+    }
+  ]
+}
