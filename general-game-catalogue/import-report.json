@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T16:06:40.066646+00:00",
+  "generatedAt": "2026-12-05T16:13:14.510212+00:00",
   "status": "ok",
-  "count": 0,
+  "count": 213,
   "sources": [
     {
       "id": "local-csv",
@@ -17,6 +17,14 @@
       "accepted": 0,
       "rejected": 0,
       "duplicates": 0,
+      "status": "ok"
+    },
+    {
+      "id": "wikidata-e-pegi3",
+      "read": 215,
+      "accepted": 215,
+      "rejected": 0,
+      "duplicates": 2,
       "status": "ok"
     }
   ]
