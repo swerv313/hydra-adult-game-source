@@ -1,0 +1,39 @@
+name: Build adult-game catalogues
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "15 2 * * *" # Daily at 02:15 UTC
+  push:
+    paths:
+      - "hydra-adult-game-project/**"
+      - ".github/workflows/daily-update.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: adult-game-catalogue
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install -r hydra-adult-game-project/requirements.txt
+      - name: Generate JSON files
+        run: python hydra-adult-game-project/src/build_sources.py
+      - name: Commit generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add hydra-adult-game-project/catalogue.json hydra-adult-game-project/hydra-source.json
+          git diff --cached --quiet || git commit -m "Daily catalogue refresh"
+          git push
