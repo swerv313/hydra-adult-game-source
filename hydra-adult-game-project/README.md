@@ -1,52 +1,60 @@
 # Hydra Adult Game Companion Source
 
-A small, GitHub-hosted project that builds:
+This repository builds two separate JSON files:
 
-- `catalogue.json`: a discovery catalogue for listings from itch.io, F95zone and Nutaku.
-- `hydra-source.json`: a **separate Hydra download-source file** containing only download links you explicitly approve and are authorised to distribute/access.
+- `hydra-adult-game-project/catalogue.json`: adult-game discovery listings from itch.io, plus manually curated F95zone and Nutaku listings.
+- `hydra-adult-game-project/hydra-source.json`: a Hydra-compatible download source containing only links explicitly added to the approved-download CSV.
 
 ## Important Hydra limitation
 
-Hydra's official Download Sources feature reads a JSON file containing `name` and `downloads`. Each download needs a title, file size, one or more supported `uris`, and an upload date. Hydra matches the title against its own game catalogue; this source **does not add new games to Hydra's catalogue**. Unsupported hosts are ignored.
+Hydra's official Download Sources feature reads a JSON file with a top-level `name` and `downloads` array. Each download needs `title`, `fileSize`, `uris`, and an ISO-8601 `uploadDate`. Hydra matches each title to its own game catalogue. A source does **not** create new game entries, and browser-only titles will not become PC downloads.
 
-This project therefore keeps the wider discovery catalogue separate from Hydra's download-source format. Browser games and games Hydra does not recognise remain discoverable in `catalogue.json`, but will not magically become downloadable entries in Hydra.
+Official format and supported hosts: https://hydralauncher.gg/docs/download-sources
 
-Official format: https://hydralauncher.gg/docs/download-sources
+## Collection approach
 
-## Sources and collection approach
+- **itch.io:** public RSS feeds for the Adult and Erotic tags are configured in `config.json`. itch.io documents that browse-page URLs can be converted to RSS by appending `.xml`.
+- **F95zone:** add listings you are permitted to use to `data/community-listings.csv`. This starter does not log in, scrape member-only pages, bypass access controls, or fetch forum attachments.
+- **Nutaku:** add public game-page listings you are permitted to use to the same CSV. Browser games are catalogue entries, not PC installers.
 
-- **itch.io:** reads RSS feeds. itch.io documents RSS feeds for browse pages by appending `.xml`, plus its new-games feed. Set the feed URLs you want in `config.json`. Use an adult-filtered browse page's `.xml` URL if itch.io exposes that page to your account/browser.
-- **F95zone:** import listings you are permitted to use via `data/community-listings.csv`. This starter does not sign in, scrape member-only pages, bypass access controls, or download forum attachments.
-- **Nutaku:** import public game-page listings you are permitted to use via `data/community-listings.csv`. This starter does not automate account access or attempt to turn browser games into PC installers.
+For F95zone and Nutaku, the CSV importer requires `adult=true`. This avoids guessing age classification from a title. Only include lawful adult content involving adults.
 
-The CSV import is deliberately straightforward and auditable. You can add entries manually as you discover them. Do not add pirated, leaked, paywall-bypassed, or unauthorised downloads.
+itch.io RSS reference: https://itch.io/updates/rss-feeds-for-browsing-games
 
-## Setup on GitHub
+## Repository layout
 
-1. Create a **public** GitHub repository, e.g. `hydra-adult-game-source`.
-2. Upload all files from this project, preserving folder structure.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**; select `main` and `/ (root)`, then Save.
-5. Open **Actions** and enable workflows if GitHub prompts you.
-6. Run **Build adult-game catalogues** once using **Run workflow**.
-7. After it finishes, the files will be available at:
-   - `https://YOUR-USERNAME.github.io/YOUR-REPO/catalogue.json`
-   - `https://YOUR-USERNAME.github.io/YOUR-REPO/hydra-source.json`
+The project currently lives in `hydra-adult-game-project/`. The scheduled workflow is stored at the repository-root `.github/workflows/daily-update.yml`.
 
-GitHub Pages can take a few minutes to publish the first time.
+## Setup and publishing
+
+The Hydra source URL must be publicly reachable without a login. A private GitHub repository's raw file URL will not work in Hydra because Hydra cannot authenticate to your GitHub account.
+
+You have two choices:
+
+1. Make the repository public (the repository contents, including the catalogue, will be visible to everyone); or
+2. Keep the repository private and use GitHub Pages only if your GitHub plan and Pages visibility settings allow a publicly accessible site from a private repository.
+
+If you enable GitHub Pages from `main` and `/(root)`, the URLs will be:
+
+- `https://YOUR-USERNAME.github.io/YOUR-REPO/hydra-adult-game-project/catalogue.json`
+- `https://YOUR-USERNAME.github.io/YOUR-REPO/hydra-adult-game-project/hydra-source.json`
+
+For a public repository, the raw JSON URL is also available:
+
+- `https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-REPO/main/hydra-adult-game-project/hydra-source.json`
 
 ## Add the source to Hydra
 
 1. Open Hydra → **Settings → Download sources**.
 2. Choose **Add source**.
-3. Paste the direct URL to `hydra-source.json`.
-4. Add it, then use **Sync sources**.
+3. Paste the public direct URL to `hydra-source.json`.
+4. Add it, then choose **Sync sources**.
 
-Only entries in `data/approved-downloads.csv` are written to the Hydra file. Initially it is empty, so the first generated Hydra source is safe and valid but contains no download entries.
+The download list starts empty. Only links in `data/approved-downloads.csv` are included. Add only links you are legally entitled to use. Ordinary store or forum pages are not supported download URIs.
 
-## Add catalogue listings
+## Add F95zone and Nutaku catalogue listings
 
-Edit `data/community-listings.csv` and add one row per listing:
+Edit `data/community-listings.csv`, adding one row per listing:
 
 ```csv
 platform,title,url,release_date,description,adult,game_type
@@ -54,7 +62,7 @@ F95zone,Example title,https://example.com/game-page,2026-01-01,Short description
 Nutaku,Example browser title,https://www.nutaku.net/games/example/,2026-01-01,Short description,true,Browser
 ```
 
-`adult` should be `true` only for content you have confirmed is intended for adults. The project does not infer age classification from names or images. Only include lawful adult content involving adults.
+Only rows with `adult=true` are included.
 
 ## Approve a Hydra-compatible download
 
@@ -65,28 +73,26 @@ title,file_size,uri,upload_date,notes
 Example title,1.2 GB,https://gofile.io/d/REPLACE_WITH_AUTHORISED_LINK,2026-01-01,Official creator download
 ```
 
-The URI must be a supported Hydra hoster or magnet link, and the link must be one you are legally entitled to use. Hydra currently documents supported hosters at its download-source documentation. Do not put ordinary game-page URLs in this file.
+The URI must use one of Hydra's currently supported hosters or a magnet link. Check the official documentation before adding a host. Do not add pirated, leaked, paywall-bypassed, or unauthorised downloads.
 
-For multipart releases, use one row per part with the same title; Hydra supports multiple URIs for a single download entry.
+For multipart releases, use one row per part with the same title, file size and date; the generator groups their URIs together.
 
 ## Daily updates
 
-The GitHub Actions workflow runs daily at 02:15 UTC and can also be run manually. It refreshes configured itch.io RSS feeds and rebuilds both JSON files.
+GitHub Actions runs daily at 02:15 UTC and can also be started manually from the repository's **Actions** tab. It refreshes the configured itch.io RSS feeds and rebuilds both JSON files. F95zone and Nutaku CSV entries are retained until you edit them.
 
 ## Local test
 
 Python 3.11+:
 
 ```bash
-python -m pip install -r requirements.txt
-python src/build_sources.py
+python -m pip install -r hydra-adult-game-project/requirements.txt
+python hydra-adult-game-project/src/build_sources.py
 ```
 
-Generated files are written to the repository root.
-
-## Privacy and safety
+## Safety and privacy
 
 - Never add passwords, cookies, API keys or session tokens to this repository.
 - Do not automate access to private/member-only pages.
-- Treat third-party download links as untrusted. Verify the uploader and scan files with your security software.
-- Keep the repository private if you do not want your adult-game catalogue publicly visible. Note that GitHub Pages availability and visibility depend on your GitHub plan and repository settings.
+- Treat third-party download links as untrusted. Verify the uploader and scan files with security software.
+- Consider repository visibility carefully: a public repository exposes the adult-game catalogue to everyone.
