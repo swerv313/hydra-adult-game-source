@@ -8,6 +8,8 @@ are an explicit allow-list in data/approved-downloads.csv.
 from __future__ import annotations
 
 import csv
+import html
+from urllib.parse import urlsplit
 import json
 import re
 import sys
@@ -77,7 +79,7 @@ def load_itch(config: dict) -> list[dict]:
             if published:
                 date = datetime(*published[:6], tzinfo=timezone.utc).date().isoformat()
             summary = re.sub(r"<[^>]+>", " ", entry.get("summary", ""))
-            summary = re.sub(r"\s+", " ", summary).strip()[:500]
+            summary = re.sub(r"\s+", " ", html.unescape(summary)).strip()[:500]
             items.append({
                 "platform": "itch.io",
                 "title": title,
@@ -115,7 +117,15 @@ def load_community() -> list[dict]:
 
 def valid_hydra_uri(uri: str) -> bool:
     uri = uri.strip()
-    return any(uri.startswith(prefix) for prefix in SUPPORTED_PREFIXES)
+    if uri.startswith("magnet:"):
+        return True
+    try:
+        parsed = urlsplit(uri)
+        if parsed.scheme != "https" or parsed.username or parsed.password:
+            return False
+        return any(parsed.hostname == urlsplit(prefix).hostname and parsed.path.startswith(urlsplit(prefix).path) for prefix in SUPPORTED_PREFIXES if prefix.startswith("https://"))
+    except ValueError:
+        return False
 
 
 def load_approved_downloads() -> list[dict]:
@@ -143,7 +153,10 @@ def load_approved_downloads() -> list[dict]:
 
 def main() -> None:
     config = json.loads(CONFIG.read_text(encoding="utf-8"))
-    catalogue = load_itch(config) + load_community()
+    fresh = load_itch(config)
+    if not fresh:
+        raise RuntimeError("No feed entries received; preserving published catalogue")
+    catalogue = fresh + load_community()
 
     unique = {}
     for item in catalogue:
