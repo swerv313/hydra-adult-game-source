@@ -1,7 +1,7 @@
 {
   "name": "Adult Games Companion Catalogue",
-  "generatedAt": "2026-12-05T17:11:09.858045+00:00",
-  "count": 44,
+  "generatedAt": "2026-12-06T10:21:22.807418+00:00",
+  "count": 51,
   "items": [
     {
       "platform": "itch.io",
@@ -12,7 +12,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -23,7 +23,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -34,7 +34,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -56,7 +56,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -67,7 +67,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -78,7 +78,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -89,7 +89,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -122,7 +122,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -133,7 +133,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -144,7 +144,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -155,7 +155,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -166,7 +166,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -177,7 +177,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -199,7 +199,29 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
+    },
+    {
+      "platform": "itch.io",
+      "title": "Isekai Brothel [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+      "url": "https://isekaibrothel.itch.io/isekai-brothel",
+      "release_date": "2022-10-16",
+      "description": "Adult dating simulator with characters from different Animes/Mangas.",
+      "adult": true,
+      "game_type": "Unknown",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "platform": "itch.io",
+      "title": "Lusty Buccaneers [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+      "url": "https://nika-dev.itch.io/lusty-buccaneers",
+      "release_date": "2025-04-02",
+      "description": "A NSFW Visual Novel",
+      "adult": true,
+      "game_type": "Unknown",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -210,7 +232,18 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
+    },
+    {
+      "platform": "itch.io",
+      "title": "Mega Girl! Super Lewd Robot! (ANDROID VERSION) [Free] [Platformer] [Android]",
+      "url": "https://seaofsand.itch.io/megagirl-android",
+      "release_date": "2026-11-28",
+      "description": "a NSFW action platformer parody with megaman-like mechanics!",
+      "adult": true,
+      "game_type": "Unknown",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -221,7 +254,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -232,7 +265,18 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
+    },
+    {
+      "platform": "itch.io",
+      "title": "My New Second Chance [EP34] [FREE] [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+      "url": "https://abbys-cat.itch.io/my-new-second-chance",
+      "release_date": "2024-02-12",
+      "description": "What would you do if you had the chance to go back in time and date beautiful girls?⏳💕",
+      "adult": true,
+      "game_type": "Unknown",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -243,7 +287,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -254,7 +298,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -287,7 +331,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -298,7 +342,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -320,7 +364,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -331,7 +375,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -342,7 +386,29 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
+    },
+    {
+      "platform": "itch.io",
+      "title": "Single Mother v0.27 [Free] [Adventure] [Windows] [macOS] [Android]",
+      "url": "https://fairyteller.itch.io/single-mother",
+      "release_date": "2024-04-15",
+      "description": "Single Mother: Your choices, your adventure. Navigate life's challenges as a resilient single mother.",
+      "adult": true,
+      "game_type": "Unknown",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "platform": "itch.io",
+      "title": "Snapshot Studio [Free] [Simulation]",
+      "url": "https://tinysecretgames.itch.io/snapshot-studio",
+      "release_date": "2026-12-03",
+      "description": "Fit her, play with her, take you shot!",
+      "adult": true,
+      "game_type": "Unknown",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -353,7 +419,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -364,7 +430,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -375,7 +441,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -386,7 +452,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -397,7 +463,18 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
+    },
+    {
+      "platform": "itch.io",
+      "title": "The Halo Project [Free] [Simulation] [Windows] [Android]",
+      "url": "https://hushhushgames.itch.io/the-halo-project",
+      "release_date": "2023-03-18",
+      "description": "Topple the dominoes of girls, grow your harem of obedient slaves",
+      "adult": true,
+      "game_type": "Unknown",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -430,7 +507,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -441,7 +518,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -452,7 +529,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -463,7 +540,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -474,7 +551,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "platform": "itch.io",
@@ -485,7 +562,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     }
   ]
 }
