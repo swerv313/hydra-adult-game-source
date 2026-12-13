@@ -1,7 +1,7 @@
 {
   "name": "Adult Games Companion Catalogue",
-  "generatedAt": "2026-12-12T16:53:02.392148+00:00",
-  "count": 77,
+  "generatedAt": "2026-12-13T15:57:42.518091+00:00",
+  "count": 82,
   "items": [
     {
       "platform": "itch.io",
@@ -12,7 +12,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -23,7 +23,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -34,7 +34,18 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
+    },
+    {
+      "platform": "itch.io",
+      "title": "A Sizeable Incident v0.2 [Free] [Adventure] [Windows]",
+      "url": "https://taichigts.itch.io/a-sizeable-incident",
+      "release_date": "2026-08-15",
+      "description": "18+ only. One wrong experiment later, you’re the size of an insect… good luck.",
+      "adult": true,
+      "game_type": "Unknown",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -56,7 +67,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -111,7 +122,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -144,7 +155,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -166,7 +177,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -199,7 +210,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -210,7 +221,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -221,7 +232,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -232,7 +243,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -243,7 +254,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -254,7 +265,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -265,7 +276,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -276,7 +287,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -298,7 +309,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -342,7 +353,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -353,7 +364,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -364,7 +375,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -386,7 +397,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -408,7 +419,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -419,7 +430,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -442,6 +453,28 @@
       "game_type": "Unknown",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-10"
+    },
+    {
+      "platform": "itch.io",
+      "title": "Monster's Revenge V.0.3.5 [Free] [Adventure] [Windows]",
+      "url": "https://mrexpirednoodle.itch.io/monsters-revenge",
+      "release_date": "2024-12-01",
+      "description": "a monster escapes from the forest in which it was imprisoned. He will recreate his legend",
+      "adult": true,
+      "game_type": "Unknown",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13"
+    },
+    {
+      "platform": "itch.io",
+      "title": "My Best Deal [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+      "url": "https://pirot-king.itch.io/my-best-deal",
+      "release_date": "2023-02-08",
+      "description": "A young man finds himself in heaven where he cuts a deal with the goddess of love.​",
+      "adult": true,
+      "game_type": "Unknown",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -540,7 +573,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -551,7 +584,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -562,7 +595,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -573,7 +606,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -584,7 +617,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -606,7 +639,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -628,7 +661,18 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
+    },
+    {
+      "platform": "itch.io",
+      "title": "ShoSakyu: The Succubus I Summoned is a Noob!? [Free] [Visual Novel] [Windows] [Linux] [Android]",
+      "url": "https://ashynyuu.itch.io/shosakyu",
+      "release_date": "2024-09-17",
+      "description": "A light-hearted and charming monster girl dating sim",
+      "adult": true,
+      "game_type": "Unknown",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -661,7 +705,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -672,7 +716,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -727,7 +771,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -738,7 +782,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -749,7 +793,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -786,6 +830,17 @@
     },
     {
       "platform": "itch.io",
+      "title": "The Mysterious APP That Summons Hot Girls [12.0] [FREE] [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+      "url": "https://abbys-cat.itch.io/the-mysterious-app-that-summons-hot-girls",
+      "release_date": "2024-07-08",
+      "description": "I used my little sister's PC to date beautiful girls.🎮💕",
+      "adult": true,
+      "game_type": "Unknown",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13"
+    },
+    {
+      "platform": "itch.io",
       "title": "The Wild Within [Free] [Visual Novel] [Windows] [Linux] [Android]",
       "url": "https://ksenik.itch.io/the-wild-within",
       "release_date": "2025-03-24",
@@ -815,7 +870,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "platform": "itch.io",
@@ -848,7 +903,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     }
   ]
 }
