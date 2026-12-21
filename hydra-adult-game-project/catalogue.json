@@ -1,7 +1,7 @@
 {
   "name": "Adult Games Companion Catalogue",
-  "generatedAt": "2026-12-20T08:07:47.402833+00:00",
-  "count": 118,
+  "generatedAt": "2026-12-21T08:51:24.629257+00:00",
+  "count": 120,
   "items": [
     {
       "platform": "itch.io",
@@ -12,7 +12,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -34,7 +34,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -100,7 +100,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -133,7 +133,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -188,7 +188,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -199,7 +199,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -211,6 +211,17 @@
       "game_type": "Unknown",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08"
+    },
+    {
+      "platform": "itch.io",
+      "title": "Cabin by the Lake [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+      "url": "https://nunus-house.itch.io/cabin-by-the-lake",
+      "release_date": "2022-03-21",
+      "description": "Explore the many paths of romance, corruption and debauchery at your reunion with childhood friends.",
+      "adult": true,
+      "game_type": "Unknown",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -232,7 +243,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -265,7 +276,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -287,7 +298,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -309,7 +320,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -320,7 +331,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -331,7 +342,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -375,7 +386,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -386,7 +397,18 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
+    },
+    {
+      "platform": "itch.io",
+      "title": "Falling Undercover: Nox Syndicate [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+      "url": "https://azienda.itch.io/falling-undercover-nox-syndicate",
+      "release_date": "2025-03-12",
+      "description": "",
+      "adult": true,
+      "game_type": "Unknown",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -397,7 +419,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -408,7 +430,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -419,7 +441,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -430,7 +452,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -441,7 +463,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -452,7 +474,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -463,7 +485,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -485,7 +507,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -496,7 +518,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -529,7 +551,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -639,7 +661,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -727,7 +749,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -738,7 +760,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -826,7 +848,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -837,7 +859,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -859,7 +881,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -947,7 +969,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -980,7 +1002,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -1046,7 +1068,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -1123,7 +1145,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -1145,7 +1167,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -1156,7 +1178,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -1233,7 +1255,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -1266,7 +1288,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -1288,7 +1310,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "platform": "itch.io",
@@ -1299,7 +1321,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     }
   ]
 }
