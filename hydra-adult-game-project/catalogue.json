@@ -1,7 +1,7 @@
 {
   "name": "Adult Games Companion Catalogue",
-  "generatedAt": "2026-12-25T08:59:09.320151+00:00",
-  "count": 136,
+  "generatedAt": "2026-12-26T08:38:20.717552+00:00",
+  "count": 142,
   "items": [
     {
       "platform": "itch.io",
@@ -12,7 +12,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -78,7 +78,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -111,7 +111,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -199,7 +199,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -210,7 +210,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -298,7 +298,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -335,6 +335,17 @@
     },
     {
       "platform": "itch.io",
+      "title": "Correctional Church [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+      "url": "https://chibisstudio.itch.io/correctional-church",
+      "release_date": "2025-07-06",
+      "description": "Drama+Sex+Religion",
+      "adult": true,
+      "game_type": "Unknown",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    {
+      "platform": "itch.io",
       "title": "Corrupting My Neighbor [Free] [Role Playing] [Windows] [macOS] [Linux] [Android]",
       "url": "https://strange-girl-studios.itch.io/corrupting-my-neighbor",
       "release_date": "2024-03-25",
@@ -354,6 +365,17 @@
       "game_type": "Unknown",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-22"
+    },
+    {
+      "platform": "itch.io",
+      "title": "Cursed Overlord [NSFW] [Free] [Role Playing] [Windows] [macOS] [Linux] [Android]",
+      "url": "https://king-turtle.itch.io/cursed-overlord",
+      "release_date": "2021-07-03",
+      "description": "Adventure-RPG with elements of survival, sandbox and erotics",
+      "adult": true,
+      "game_type": "Unknown",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -430,7 +452,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -452,7 +474,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -474,7 +496,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -485,7 +507,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -507,7 +529,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -518,7 +540,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -529,7 +551,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -562,7 +584,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -573,7 +595,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -665,6 +687,17 @@
     },
     {
       "platform": "itch.io",
+      "title": "Loverse 🔞 [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+      "url": "https://immoralstudios.itch.io/loverse",
+      "release_date": "2023-05-05",
+      "description": "Date them all!",
+      "adult": true,
+      "game_type": "Unknown",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    {
+      "platform": "itch.io",
       "title": "Lust Harem (NSFW) 18+ [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
       "url": "https://xiongmao333.itch.io/lust-harem",
       "release_date": "2021-10-12",
@@ -738,7 +771,18 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
+    },
+    {
+      "platform": "itch.io",
+      "title": "Magic Academy [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+      "url": "https://wild-pear-games.itch.io/magic-academy",
+      "release_date": "2024-03-10",
+      "description": "Build your own Academy with blackjack and hookers.",
+      "adult": true,
+      "game_type": "Unknown",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -804,7 +848,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -837,7 +881,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -848,7 +892,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -859,7 +903,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -870,7 +914,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -1002,7 +1046,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -1013,7 +1057,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -1101,7 +1145,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -1112,7 +1156,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -1145,7 +1189,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -1156,7 +1200,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -1281,6 +1325,17 @@
     },
     {
       "platform": "itch.io",
+      "title": "Strive: Conquest [Free] [Role Playing] [Windows] [macOS] [Linux]",
+      "url": "https://strive4power.itch.io/strive-conquest",
+      "release_date": "2019-10-03",
+      "description": "Slave management RPG with extensive combat and roleplaying dialogues",
+      "adult": true,
+      "game_type": "Unknown",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    {
+      "platform": "itch.io",
       "title": "Stuck with my Ex's Family and ZOMBIES!? [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
       "url": "https://puushi-sama.itch.io/stuck-with-my-exs-family-and-zombies",
       "release_date": "2026-01-19",
@@ -1299,7 +1354,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -1310,7 +1365,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -1332,7 +1387,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -1446,6 +1501,17 @@
     },
     {
       "platform": "itch.io",
+      "title": "University of Problems [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+      "url": "https://dreamnow.itch.io/university-of-problems",
+      "release_date": "2020-11-29",
+      "description": "UoP",
+      "adult": true,
+      "game_type": "Unknown",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    {
+      "platform": "itch.io",
       "title": "Wasteland Lewdness [Free] [Role Playing] [Windows] [macOS] [Linux] [Android]",
       "url": "https://icy-viridian.itch.io/wasteland-lewdness",
       "release_date": "2021-05-26",
@@ -1464,7 +1530,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -1486,7 +1552,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "platform": "itch.io",
@@ -1497,7 +1563,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     }
   ]
 }
