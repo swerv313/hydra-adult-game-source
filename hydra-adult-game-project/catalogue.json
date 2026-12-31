@@ -1,7 +1,7 @@
 {
   "name": "Adult Games Companion Catalogue",
-  "generatedAt": "2026-12-30T09:18:54.818723+00:00",
-  "count": 166,
+  "generatedAt": "2026-12-31T09:24:12.314393+00:00",
+  "count": 168,
   "items": [
     {
       "platform": "itch.io",
@@ -12,7 +12,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -78,7 +78,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -89,7 +89,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -111,7 +111,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -221,7 +221,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-28"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -232,7 +232,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -243,7 +243,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -320,7 +320,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -364,7 +364,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -478,6 +478,17 @@
     },
     {
       "platform": "itch.io",
+      "title": "Desperate Elves At My Potion Shop [Free] [Puzzle] [Windows] [Linux] [Android]",
+      "url": "https://inlet-pipe-productions.itch.io/desperate-elves",
+      "release_date": "2026-12-28",
+      "description": "Hand-animated adult puzzle fantasy.",
+      "adult": true,
+      "game_type": "Unknown",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31"
+    },
+    {
+      "platform": "itch.io",
       "title": "Dimension 69 [Free] [Adventure] [Windows] [macOS] [Linux] [Android]",
       "url": "https://dussop.itch.io/dimension-69",
       "release_date": "2023-01-06",
@@ -540,7 +551,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -562,7 +573,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -573,7 +584,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -606,7 +617,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -628,7 +639,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -650,7 +661,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -683,7 +694,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -705,7 +716,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -837,7 +848,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -848,7 +859,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -859,7 +870,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -914,7 +925,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-28"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -925,7 +936,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -991,7 +1002,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -1035,7 +1046,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -1079,7 +1090,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -1222,7 +1233,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -1255,7 +1266,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -1387,7 +1398,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -1409,7 +1420,18 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
+    },
+    {
+      "platform": "itch.io",
+      "title": "Seduction Of The Demon Queen [Free] [Visual Novel] [Windows] [Android]",
+      "url": "https://varoteam.itch.io/seductionofthedemonqueen",
+      "release_date": "2025-01-17",
+      "description": "Seduce, enslave, and reign - his will bends to your infernal touch.",
+      "adult": true,
+      "game_type": "Unknown",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -1563,7 +1585,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -1596,7 +1618,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -1662,7 +1684,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -1772,7 +1794,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -1783,7 +1805,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -1794,7 +1816,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "platform": "itch.io",
@@ -1827,7 +1849,7 @@
       "adult": true,
       "game_type": "Unknown",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     }
   ]
 }
